@@ -2,5 +2,5 @@
   "appName" : "MyApp",
   "port" : 3000,
   "debug" : false,
-  "logLevel" : "info"
+  "logLevel" : "WARN"
 }
